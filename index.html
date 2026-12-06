@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/main.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a class="header__logo" href="index.html">
+                Стир Sound Fest
+            </a>
+            <nav class="header__navigation">
+                <ul class="header__list">
+                    <li class="header__item">
+                        <a class="header__link" href="#grafik">
+                            Розклад
+                        </a>
+                    </li>
+                    <li class="header__item">
+                        <a class="header__link" href="#location">
+                            Локація
+                        </a>
+                    </li>
+                    <li class="header__item">
+                        <a class="header__link" href="#tickets">
+                            Квитки
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="hero__text">
+                    18–19 липня 2026 • Луцьк
+                </p>
+                <h1 class="hero__title">
+                    Літній музичний фестиваль біля річки Стир
+                </h1>
+                <p class="hero__desc">
+                    Два дні живого звуку, локальних гуртів, електроніки та прогулянок у<br>Центральному парку ім. Лесі Українки.
+                </p>
+                <a class="hero__link" href="#tickets">
+                    Обрати квиток
+                </a>
+            </div>
+        </section>
+        <section id="grafik" class="grafik">
+            <div class="container">
+                <h2 class="title">Розклад виступів</h2>
+                <div class="grafik__box">
+                    <h3 class="grafik__subtitle">
+                        Субота, 18 липня
+                    </h3>
+                    <ul class="grafik__list">
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                15:00 Акустичний старт
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                17:00 Океан Інді
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                19:00 Волинський Біт
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                21:00 Нічний Драйв (Хедлайнер)
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="grafik__box">
+                    <h3 class="grafik__subtitle">
+                        Неділя, 19 липня
+                    </h3>
+                    <ul class="grafik__list">
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                15:30 Локальні гурти
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                17:30 Синт-Хвиля
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                19:30 Електро-Сет
+                            </p>
+                        </li>
+                        <li class="grafik__item">
+                            <p class="grafik__desc">
+                                21:30 Фінальний сет
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>   
+        </section>
+        <section id="location" class="location">
+            <div class="container">
+                <h2 class="title">Карта локації</h2>
+                <div class="location__box">
+                    <h3 class="location__subtitle">
+                        Як дістатися
+                    </h3>
+                    <ul class="location__list">
+                        <li class="location__item">
+                            <p class="location__desc">
+                                <span class="location__span">Локація:</span> Центральний парк культури та відпочинку ім. Лесі Українки, м. Луцьк.
+                            </p>
+                        </li>
+                        <li class="location__item">
+                            <p class="location__desc">
+                                <span class="location__span">Орієнтир:</span> головні алеї та відкрита зона поблизу річки Стир.
+                            </p>
+                        </li>
+                        <li class="location__item">
+                            <p class="location__desc">
+                                <span class="location__span">Відкриття входу:</span> щодня о 14:00 (виступи з 15:00 до 23:00).
+                            </p>
+                        </li>
+                        <li class="location__item">
+                            <p class="location__desc">
+                                <span class="location__span">Зручності:</span> дві сцени, фудкорт, зона відпочинку та велопарковка.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="location__box location__box--map">
+                    <iframe
+                        title="Карта локації"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=25.3080%2C50.7330%2C25.3320%2C50.7460&layer=mapnik&marker=50.7395%2C25.3200">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        <section id="tickets" class="tickets">
+            <div class="container">
+                <h2 class="title">Ціни на квитки</h2>
+                <ul class="tickets__list">
+                    <li class="tickets__item">
+                        <h3 class="tickets__subtitle">
+                            1 День
+                        </h3>
+                        <p class="tickets__desc--money">
+                            450 грн
+                        </p>
+                        <p class="tickets__desc">
+                            Вхід на обраний день (субота або неділя) та доступ до обох сцен і фудкорту.
+                        </p>
+                        <button class="tickets__button">
+                            Обрати квиток
+                        </button>
+                    </li>
+                    <li class="tickets__item">
+                        <h3 class="tickets__subtitle">
+                            2 День
+                        </h3>
+                        <p class="tickets__desc--money">
+                            750 грн
+                        </p>
+                        <p class="tickets__desc">
+                            Повний доступ на суботу та неділю + фестивальний браслет на вході.
+                        </p>
+                        <button class="tickets__button">
+                            Обрати квиток
+                        </button>
+                    </li>
+                    <li class="tickets__item">
+                        <h3 class="tickets__subtitle">
+                            VIP Pass
+                        </h3>
+                        <p class="tickets__desc--money">
+                            1300 грн
+                        </p>
+                        <p class="tickets__desc">
+                            Окремий швидкий прохід, зона ближче до Головної сцени та лаунж-місця.
+                        </p>
+                        <button class="tickets__button">
+                            Обрати квиток
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <ul class="footer__list">
+                <li class="footer__item">
+                    <p class="footer__desc">
+                        © 2026 Стир Sound Fest
+                    </p>
+                </li>
+                <li class="footer__item">
+                    <p class="footer__desc">
+                        info@styrsound.ua
+                    </p>
+                </li>
+                <li class="footer__item">
+                    <p class="footer__desc">
+                        Центральний парк ім. Лесі Українки, Луцьк
+                    </p>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

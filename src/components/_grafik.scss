@@ -1,0 +1,50 @@
+.grafik {
+  padding: 24px 0;
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .title {
+    grid-column: 1 / -1;
+    margin-bottom: 4px;
+  }
+
+  &__box {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 20px;
+  }
+
+  &__subtitle {
+    margin-bottom: 12px;
+    color: #ffffff;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__item {
+    padding-bottom: 8px;
+    border-bottom: 1px solid #374151;
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  &__desc {
+    color: #d1d5db;
+  }
+}

@@ -1,0 +1,52 @@
+.tickets {
+  padding: 24px 0 40px;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+
+    @media (max-width: 820px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__item {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+
+        &:hover {
+            border: 1px solid #fbbf24;
+        }
+  }
+
+  &__desc--money {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #fbbf24;
+  }
+
+  &__desc {
+    color: #d1d5db;
+    flex-grow: 1;
+  }
+
+  &__button {
+    background-color: #f59e0b;
+    color: #111827;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: bold;
+
+    &:hover {
+      background-color: #fbbf24;
+    }
+  }
+}

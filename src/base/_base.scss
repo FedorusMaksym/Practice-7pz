@@ -1,0 +1,26 @@
+$bg-dark: #111827;
+$surface: #1f2937;
+$border: #374151;
+$accent: #f59e0b;
+$accent-hover: #fbbf24;
+$text-main: #f3f4f6;
+$text-muted: #d1d5db;
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: $bg-dark;
+  color: $text-main;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.title {
+  font-size: 1.6rem;
+  color: $accent-hover;
+  margin-bottom: 20px;
+}
